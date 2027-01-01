@@ -37,6 +37,13 @@ plugins {
     id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
 }
 
+includeBuild("third_party/nemo-editor") {
+    dependencySubstitution {
+        substitute(module("io.github.ma7moud3ly:nemo-editor"))
+            .using(project(":nemo-editor"))
+    }
+}
+
 rootProject.name = "micro-repl"
 
 include(":shared")

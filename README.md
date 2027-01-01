@@ -86,6 +86,12 @@ desktop windows.
 
 ### Build
 
+When cloning from source, initialize the bundled editor dependency first:
+
+```bash
+git submodule update --init --recursive
+```
+
 The app comes in two flavors: `default` has no analytics, and `gms` adds
 Firebase Analytics and Crashlytics.
 
