@@ -109,6 +109,9 @@ kotlin {
         androidMain.dependencies {
             implementation(libs.compose.uiToolingPreview)
             implementation(libs.compose.uiTooling)
+            implementation(libs.sora.editor)
+            implementation(libs.sora.language.monarch)
+            implementation(libs.monarch.language.pack)
 
             // BackHandler, and the Activity the AppManager drives
             implementation(libs.androidx.activity.compose)

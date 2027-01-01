@@ -1,0 +1,4 @@
+[submodule "third_party/nemo-editor"]
+	path = third_party/nemo-editor
+	url = https://github.com/Novan24/nemo-editor.git
+	branch = fix/debounced-background-highlighting
