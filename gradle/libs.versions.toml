@@ -87,6 +87,7 @@ lifecycle-viewmodel-navigation3 = { module = "org.jetbrains.androidx.lifecycle:l
 koin-android = { module = "io.insert-koin:koin-android" }
 nemo-editor = { module = "io.github.ma7moud3ly:nemo-editor", version.ref = "nemoEditor" }
 sora-editor = { module = "io.github.rosemoe:editor", version.ref = "soraEditor" }
+sora-language-monarch = { module = "io.github.rosemoe:language-monarch", version.ref = "soraEditor" }
 monarch-language-pack = { module = "io.github.dingyi222666.monarch:monarch-language-pack", version.ref = "monarchLanguagePack" }
 usb-serial-forandroid = { module = "com.github.mik3y:usb-serial-for-android", version.ref = "usbSerialForAndroid" }
 desugar_jdk_libs = { module = "com.android.tools:desugar_jdk_libs", version.ref = "desugarJdk" }
