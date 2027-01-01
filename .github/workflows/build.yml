@@ -1,23 +1,24 @@
 name: build
 
 on:
-  # Pull requests get a quick debug build of every platform.
+  # Pull requests and master pushes get debug builds of every platform.
   pull_request:
     branches: [master]
-  # Tags produce release builds and publish them.
   push:
+    branches: [master]
     tags: ["v*"]
+  workflow_dispatch:
 
 concurrency:
   group: build-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
-  # --- pull request: debug builds ---------------------------------------------------
+  # --- debug builds -----------------------------------------------------------------
 
   check:
     name: debug (Android, Linux desktop, web)
-    if: github.event_name == 'pull_request'
+    if: github.event_name == 'pull_request' || github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
