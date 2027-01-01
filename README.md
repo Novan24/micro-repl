@@ -180,7 +180,10 @@ ready to host on any static server.
 - [Kotlin Multiplatform](https://kotlinlang.org/docs/multiplatform.html) and
   [Compose Multiplatform](https://www.jetbrains.com/compose-multiplatform/): one
   codebase for Android, Desktop and Web
+- [Sora Editor](https://github.com/Rosemoe/sora-editor): Android's viewport-rendered
+  code editor ([LGPL-2.1](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt))
 - [nemo-editor](https://github.com/Ma7moud3ly/nemo-editor): the Compose code editor
+  used on Desktop and Web
 - [usb-serial-for-android](https://github.com/mik3y/usb-serial-for-android): USB serial on Android
 - [jSerialComm](https://fazecast.github.io/jSerialComm/): serial ports on Windows, macOS and Linux
 - [Web Serial API](https://developer.mozilla.org/docs/Web/API/Web_Serial_API): serial ports in the browser

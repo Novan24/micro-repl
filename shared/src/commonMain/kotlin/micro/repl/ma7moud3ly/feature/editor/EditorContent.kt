@@ -20,9 +20,9 @@ import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.compose.ui.input.key.type
 import androidx.compose.ui.tooling.preview.Devices.DESKTOP
 import androidx.compose.ui.tooling.preview.Preview
-import io.ma7moud3ly.nemo.NemoCodeEditor
 import micro.repl.ma7moud3ly.feature.editor.manager.EditorManager
 import micro.repl.ma7moud3ly.feature.editor.model.EditorEvent
+import micro.repl.ma7moud3ly.feature.editor.PlatformCodeEditor
 import micro.repl.ma7moud3ly.ui.components.ProgressView
 import micro.repl.ma7moud3ly.ui.theme.AppTheme
 import micro.repl.ma7moud3ly.ui.theme.AppThemes
@@ -82,7 +82,7 @@ fun EditorScreenContent(
                 .navigationBarsPadding()
                 .imePadding()
         ) {
-            NemoCodeEditor(
+            PlatformCodeEditor(
                 state = editorManager.codeState,
                 settings = editorManager.settings,
                 modifier = Modifier.fillMaxSize()
